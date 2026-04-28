@@ -1,0 +1,17 @@
+D:\dotNet\SerializationandDeserialization\ProductApp\obj\Debug\net10.0\ProductApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\dotNet\SerializationandDeserialization\ProductApp\obj\Debug\net10.0\ProductApp.AssemblyInfoInputs.cache
+D:\dotNet\SerializationandDeserialization\ProductApp\obj\Debug\net10.0\ProductApp.AssemblyInfo.cs
+D:\dotNet\SerializationandDeserialization\ProductApp\obj\Debug\net10.0\ProductApp.csproj.CoreCompileInputs.cache
+D:\dotNet\SerializationandDeserialization\ProductApp\obj\Debug\net10.0\ProductApp.csproj.AssemblyReference.cache
+D:\dotNet\SerializationandDeserialization\ProductApp\bin\Debug\net10.0\ProductApp.exe
+D:\dotNet\SerializationandDeserialization\ProductApp\bin\Debug\net10.0\ProductApp.deps.json
+D:\dotNet\SerializationandDeserialization\ProductApp\bin\Debug\net10.0\ProductApp.runtimeconfig.json
+D:\dotNet\SerializationandDeserialization\ProductApp\bin\Debug\net10.0\ProductApp.dll
+D:\dotNet\SerializationandDeserialization\ProductApp\bin\Debug\net10.0\ProductApp.pdb
+D:\dotNet\SerializationandDeserialization\ProductApp\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\dotNet\SerializationandDeserialization\ProductApp\obj\Debug\net10.0\ProductApp.csproj.Up2Date
+D:\dotNet\SerializationandDeserialization\ProductApp\obj\Debug\net10.0\ProductApp.dll
+D:\dotNet\SerializationandDeserialization\ProductApp\obj\Debug\net10.0\refint\ProductApp.dll
+D:\dotNet\SerializationandDeserialization\ProductApp\obj\Debug\net10.0\ProductApp.pdb
+D:\dotNet\SerializationandDeserialization\ProductApp\obj\Debug\net10.0\ProductApp.genruntimeconfig.cache
+D:\dotNet\SerializationandDeserialization\ProductApp\obj\Debug\net10.0\ref\ProductApp.dll
